@@ -1,0 +1,7 @@
+﻿rule_variant,agent_1,agent_2,agent_1_color,board_size,seed,winner,plies,captures_1,captures_2,max_combo_1,max_combo_2,duration,end_reason
+G0,random,greedy,white,9x5,288545019,greedy,12,14,22,5,3,0.0788,terminal
+G0,random,greedy,black,9x5,1222356006,greedy,21,18,22,6,4,0.1738,terminal
+G0,random,greedy,white,9x5,1819850096,random,23,22,19,4,4,0.1164,terminal
+G0,random,greedy,black,9x5,1722851097,greedy,15,13,22,3,6,0.143,terminal
+G0,random,greedy,white,9x5,1640193507,greedy,12,11,22,2,4,0.0743,terminal
+G0,random,greedy,black,9x5,135520873,greedy,15,11,22,3,4,0.1358,terminal
