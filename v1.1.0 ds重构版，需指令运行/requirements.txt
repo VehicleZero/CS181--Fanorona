@@ -1,0 +1,7 @@
+# 核心运行: 仅 Python 标准库(Python ≥ 3.10,推荐 3.14),无需任何第三方包
+# 文本可视化、自动对局、CSV 统计都零依赖。
+
+# ---- 以下为可选增强(按需取消注释安装) ----
+# numpy>=1.26        # rl/env.py 观察编码(numpy 数组;未安装时返回嵌套 list)
+# matplotlib>=3.7    # experiments/plot.py 图表(未安装时自动降级为 ASCII 柱状图)
+# pygame>=2.5        # fanorona/gui.py 图形界面(未安装时只能使用文本界面)
